@@ -4,7 +4,7 @@
 \alias{calcLM}
 \title{Calculate Life-time Multiplier for chemical degradation}
 \usage{
-calcLM(Temp, RH, EA = 100)
+calcLM(Temp, RH, EA = 100000)
 }
 \arguments{
 \item{Temp}{Temperature (Celsius)}
@@ -12,7 +12,7 @@ calcLM(Temp, RH, EA = 100)
 \item{RH}{Relative Humidity (0-100\%)}
 
 \item{EA}{Activation Energy (J/mol).
-100 J/mol for cellulosic (paper) or 70 J/mol yellowing varnish}
+100000 J/mol (100 kJ/mol) for cellulosic (paper) or 70000 J/mol (70 kJ/mol) yellowing varnish}
 }
 \value{
 Lifetime multiplier
@@ -28,8 +28,8 @@ that prolong lifetime; values <1 indicate higher risk of chemical degradation.
 }
 \details{
 Based on the experiments of the rate of decay of paper, films and dyes.
-Activation energy, Ea = 100 J/mol (degradation of cellulose - paper),
-70 J/mol (yellowing of varnish - furniture, painting, sculpture).
+Activation energy, Ea = 100000 J/mol (100 kJ/mol, degradation of cellulose - paper),
+70000 J/mol (70 kJ/mol, yellowing of varnish - furniture, painting, sculpture).
 
 Gas constant, R = 8.314 J/K.mol
 
@@ -47,7 +47,7 @@ The data is based on experiments on paper, synthetic films and dyes.
 # Lifetime multiplier at 20°C (Temp) and 50\% relative humidity (RH)
 calcLM(20, 50)
 
-calcLM(20, 50, EA = 70)
+calcLM(20, 50, EA = 70000)
 
 
 # mydata file
