@@ -100,7 +100,7 @@ mydata |> add_conservation_calcs() |> dplyr::glimpse()
 #> $ Mould_rate        <dbl> 0, 0, 0, 0, 0
 #> $ Mould_index       <dbl> 0, 0, 0, 0, 0
 #> $ PreservationIndex <dbl> 45.25849, 45.38181, 45.50580, 46.07769, 46.20393
-#> $ Lifetime          <dbl> 1.107855, 1.108860, 1.109869, 1.109854, 1.110866
+#> $ Lifetime          <dbl> 1.159616, 1.163725, 1.167860, 1.184124, 1.188344
 #> $ EMC_wood          <dbl> 7.201471, 7.186361, 7.171247, 7.173308, 7.158186
 
 ```

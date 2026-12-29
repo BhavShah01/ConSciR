@@ -13,7 +13,7 @@ risk of chemical degradation.
 ## Usage
 
 ``` r
-calcLM(Temp, RH, EA = 100)
+calcLM(Temp, RH, EA = 100000)
 ```
 
 ## Arguments
@@ -28,8 +28,8 @@ calcLM(Temp, RH, EA = 100)
 
 - EA:
 
-  Activation Energy (J/mol). 100 J/mol for cellulosic (paper) or 70
-  J/mol yellowing varnish
+  Activation Energy (J/mol). 100000 J/mol (100 kJ/mol) for cellulosic
+  (paper) or 70000 J/mol (70 kJ/mol) yellowing varnish
 
 ## Value
 
@@ -38,8 +38,9 @@ Lifetime multiplier
 ## Details
 
 Based on the experiments of the rate of decay of paper, films and dyes.
-Activation energy, Ea = 100 J/mol (degradation of cellulose - paper), 70
-J/mol (yellowing of varnish - furniture, painting, sculpture).
+Activation energy, Ea = 100000 J/mol (100 kJ/mol, degradation of
+cellulose - paper), 70000 J/mol (70 kJ/mol, yellowing of varnish -
+furniture, painting, sculpture).
 
 Gas constant, R = 8.314 J/K.mol
 
@@ -70,7 +71,7 @@ Martens Marco, 2012: Climate Risk Assessment in Museums (Thesis, Tue).
 calcLM(20, 50)
 #> [1] 1
 
-calcLM(20, 50, EA = 70)
+calcLM(20, 50, EA = 70000)
 #> [1] 1
 
 
@@ -82,11 +83,11 @@ mydata |> dplyr::mutate(LifeTime = calcLM(Temp, RH))
 #> # A tibble: 5 × 6
 #>   Site   Sensor Date                 Temp    RH LifeTime
 #>   <chr>  <chr>  <dttm>              <dbl> <dbl>    <dbl>
-#> 1 London Room 1 2024-01-01 00:00:00  21.8  36.8     1.11
-#> 2 London Room 1 2024-01-01 00:15:00  21.8  36.7     1.11
-#> 3 London Room 1 2024-01-01 00:29:59  21.8  36.6     1.11
-#> 4 London Room 1 2024-01-01 00:44:59  21.7  36.6     1.11
-#> 5 London Room 1 2024-01-01 00:59:59  21.7  36.5     1.11
+#> 1 London Room 1 2024-01-01 00:00:00  21.8  36.8     1.16
+#> 2 London Room 1 2024-01-01 00:15:00  21.8  36.7     1.16
+#> 3 London Room 1 2024-01-01 00:29:59  21.8  36.6     1.17
+#> 4 London Room 1 2024-01-01 00:44:59  21.7  36.6     1.18
+#> 5 London Room 1 2024-01-01 00:59:59  21.7  36.5     1.19
 
 mydata |>
   dplyr::mutate(LM = calcLM(Temp, RH)) |>
@@ -94,6 +95,6 @@ mydata |>
 #> # A tibble: 1 × 1
 #>   LM_avg
 #>    <dbl>
-#> 1   1.11
+#> 1   1.17
 
 ```
