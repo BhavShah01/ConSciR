@@ -27,13 +27,13 @@ Source:
 [`DESCRIPTION`](https://github.com/BhavShah01/ConSciR/blob/master/DESCRIPTION)
 
 Shah B, Cosaert A, Beltran V (2026). *ConSciR: Tools for Conservation
-Science*. R package version 0.3.0,
+Science*. R package version 0.3.1,
 <https://bhavshah01.github.io/ConSciR/>.
 
     @Manual{,
       title = {ConSciR: Tools for Conservation Science},
       author = {Bhavesh Shah and Annelies Cosaert and Vincent Beltran},
       year = {2026},
-      note = {R package version 0.3.0},
+      note = {R package version 0.3.1},
       url = {https://bhavshah01.github.io/ConSciR/},
     }

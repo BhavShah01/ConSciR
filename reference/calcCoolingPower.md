@@ -51,10 +51,10 @@ ASHRAE Handbook Fundamentals
 
 ``` r
 calcCoolingPower(30, 22, 70, 55, 0.8)
-#> [1] 0.03049663
+#> [1] 30.49663
 
 calcCoolingPower(Temp1 = 25, Temp2 = 20, RH1 = 70, RH2 = 50, volumeFlowRate = 0.5)
-#> [1] 0.01296257
+#> [1] 12.96257
 
 
 

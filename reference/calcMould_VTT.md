@@ -100,7 +100,7 @@ calcMould_VTT(Temp = 25, RH = 85)
 #> [1] 0.01838254
 
 calcMould_VTT(Temp = 18, RH = 70, M_prev = 2, sensitivity = "medium", wood = 1, surface = 1)
-#> [1] 2.001801
+#> [1] 2
 
 # mydata file
 filepath <- data_file_path("mydata.xlsx")

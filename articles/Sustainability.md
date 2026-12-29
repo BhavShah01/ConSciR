@@ -358,15 +358,15 @@ mydata_summary
 #> # Groups:   Sensor [3]
 #>   Sensor Specification Lifetime PreservationIndex EMC_wood Mould_LIM Mould_index
 #>   <chr>  <chr>            <dbl>             <dbl>    <dbl>     <int>       <dbl>
-#> 1 Exter… 1) Do Nothing    2.24               89.5    0.935      8497     141.   
-#> 2 Exter… 2) Narrow Sp…    1.36               54.7    1         13122       0.953
-#> 3 Exter… 3) Broader S…    1.83               72.5    1.000     11226      17.5  
-#> 4 Room 1 1) Do Nothing    1.09               43.7    0.978         4       0.502
-#> 5 Room 1 2) Narrow Sp…    0.947              39.3    1             6       0.157
-#> 6 Room 1 3) Broader S…    1.08               43.5    1             6       0.465
-#> 7 Room … 1) Do Nothing    1.05               42.1    0.971         0       0.140
-#> 8 Room … 2) Narrow Sp…    0.897              37.3    1             0       0.135
-#> 9 Room … 3) Broader S…    1.05               42.0    1             0       0.140
+#> 1 Exter… 1) Do Nothing    2.24               89.5    0.935      8497        109.
+#> 2 Exter… 2) Narrow Sp…    1.36               54.7    1         13122          0 
+#> 3 Exter… 3) Broader S…    1.83               72.5    1.000     11226          0 
+#> 4 Room 1 1) Do Nothing    1.09               43.7    0.978         4          0 
+#> 5 Room 1 2) Narrow Sp…    0.947              39.3    1             6          0 
+#> 6 Room 1 3) Broader S…    1.08               43.5    1             6          0 
+#> 7 Room … 1) Do Nothing    1.05               42.1    0.971         0          0 
+#> 8 Room … 2) Narrow Sp…    0.897              37.3    1             0          0 
+#> 9 Room … 3) Broader S…    1.05               42.0    1             0          0
 ```
 
 - The **“Do Nothing”** specification shows baseline risk levels and zero

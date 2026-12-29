@@ -13,7 +13,7 @@ risk of chemical degradation.
 ## Usage
 
 ``` r
-calcLM(Temp, RH, EA = 100000)
+calcLM(Temp, RH, EA = 1e+05)
 ```
 
 ## Arguments
