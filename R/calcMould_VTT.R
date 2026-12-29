@@ -95,7 +95,7 @@ calcMould_VTT <- function(Temp, RH, M_prev = 0, sensitivity = "very", wood = 0, 
       ifelse(
         temp > 20,
         80,
-        -0.00267 * temp^3 + 0.160 * temp^2 + 3.13 * temp + 100)
+        -0.00267 * temp^3 + 0.160 * temp^2 - 3.13 * temp + 100) # sign corrected
 
     # Maximum Mould growth index M
     M_max <- A + B * ((RH_crit - rh) / (RH_crit - 100)) - C * ((RH_crit - rh) / (RH_crit - 100))^2

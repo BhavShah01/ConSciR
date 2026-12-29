@@ -1,3 +1,10 @@
+# ConSciR 0.3.1
+
+* parse_brand function added 
+* Correction to calcCoolingPower
+* Correction to calcMould_VTT
+* Correction to calcLM
+
 # ConSciR 0.3.0
 
 * Added humidity, time, adjustment functions - currently under development.

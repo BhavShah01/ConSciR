@@ -35,7 +35,7 @@ calcCoolingPower <- function(Temp1, Temp2, RH1, RH2, volumeFlowRate) {
   rho <- calcAD(Temp1, RH1)
   massFlowRate <- volumeFlowRate * rho
   coolingPowerWatts <- massFlowRate * (h1 - h2)
-  coolingPowerKW <- coolingPowerWatts / 1000
+  coolingPowerKW <- coolingPowerWatts # / 1000 # corrected
   coolingPowerKW <- pmax(coolingPowerKW, 0)
   return(coolingPowerKW)
 }
