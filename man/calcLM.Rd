@@ -4,7 +4,7 @@
 \alias{calcLM}
 \title{Calculate Life-time Multiplier for chemical degradation}
 \usage{
-calcLM(Temp, RH, EA = 100000)
+calcLM(Temp, RH, EA = 1e+05)
 }
 \arguments{
 \item{Temp}{Temperature (Celsius)}

@@ -71,12 +71,8 @@ calcLM = function(Temp, RH, EA = 100000) {
 
   TempK = Temp + 273.15
 
-<<<<<<< HEAD
   # LM = (50 / RH) ^ (1/3) * exp((-EA / 8.314) * (1 / TempK - 1 / 293.15)) # corrected
   LM = (50 / RH)^1.3 * exp((EA / 8.314) * (1 / TempK - 1 / 293.15))
-=======
-  LM = (50 / RH) ^ 1.3 * exp((EA / 8.314) * (1 / TempK - 1 / 293.15))
->>>>>>> 7e5c3442e8a89d675b8feababe0b4b0b9b034cb5
 
   return(LM)
 }

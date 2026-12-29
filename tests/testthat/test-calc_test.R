@@ -32,7 +32,6 @@ testthat::test_that("calcTemp check", {
 testthat::test_that("Mixing ratio and Humidity ratio", {
   expect_equal(calcHR(Temp, RH), calcMR(Temp, RH), tolerance = 0.0000001)
 })
-<<<<<<< HEAD
 test_that("calcMould_VTT does not grow in dry air", {
   expect_equal(calcMould_VTT(20, 41, M_prev = 0), 0)
 })
@@ -50,8 +49,7 @@ test_that("halving RH more than doubles the lifetime multiplier", {
 })
 test_that("lifetime multiplier decreases with temperature", {
   expect_lt(calcLM(30, 50), calcLM(20, 50))
-=======
-
+})
 ## Conservation formula checks
 testthat::test_that("calcLM returns 1 at reference condition (20 C, 50% RH)", {
   expect_equal(calcLM(20, 50), 1, tolerance = 1e-6)
@@ -79,5 +77,4 @@ testthat::test_that("calcLM EA parameter is in J/mol with 100000 default", {
   expect_equal(calcLM(10, 50), calcLM(10, 50, EA = 100000), tolerance = 1e-6)
   expect_gt(calcLM(10, 50, EA = 70000), 2)
   expect_lt(calcLM(10, 50, EA = 70000), calcLM(10, 50, EA = 100000))
->>>>>>> 7e5c3442e8a89d675b8feababe0b4b0b9b034cb5
 })
