@@ -1,5 +1,7 @@
 # Changelog
 
+## ConSciR 0.3.2
+
 ## ConSciR 0.3.1
 
 - parse_brand function added
